@@ -1,0 +1,12 @@
+services:
+  ticktalk:
+    build: .
+    container_name: ticktalk
+    ports:
+      - "9001:8080"
+    volumes:
+      - ticktalk_data:/data
+    restart: unless-stopped
+
+volumes:
+  ticktalk_data:

@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TickTalk | Awareness, Prevention, and Protection</title>
+    <meta
+      name="description"
+      content="Learn about ticks, tick-borne diseases, and how to prevent tick bites to protect yourself, your family, and your pets."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="container nav-wrap">
+        <div class="brand">
+          <span class="brand-mark">T</span>
+          <span>TickTalk</span>
+        </div>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#diseases">Diseases</a>
+          <a href="#symptom-checker">Symptom Checker</a>
+          <a href="#prevention">Prevention</a>
+          <a href="#after-bite">After a Bite</a>
+        </nav>
+        <a class="button button-small" href="#prevention">Protect Yourself</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Tick awareness matters</p>
+            <h1>Ticks are small, but the risks can be serious.</h1>
+            <p class="lead">
+              Tick bites can spread illnesses that affect people, pets, and families
+              across parks, trails, backyards, and rural areas. Prevention and early
+              detection are your best protection.
+            </p>
+            <div class="hero-actions">
+              <a class="button" href="#diseases">Learn the Risks</a>
+              <a class="button button-secondary" href="#prevention">Prevention Tips</a>
+            </div>
+            <ul class="hero-facts" aria-label="Quick facts about ticks">
+              <li><strong>Most bites</strong> happen in tall grass or wooded areas.</li>
+              <li><strong>Ticks can be tiny</strong> and hard to spot at first.</li>
+              <li><strong>Early removal</strong> can reduce infection risk.</li>
+            </ul>
+          </div>
+          <div class="hero-visual" aria-label="Photo of a deer tick">
+            <figure class="tick-card">
+              <img
+                class="tick-photo"
+                src="images/deer-tick-stages.jpg"
+                alt="Deer tick (Ixodes scapularis) life stages and relative sizes: adult male, adult female, nymph, and larva"
+                width="1515"
+                height="494"
+                loading="eager"
+              />
+              <div class="alert-badge">Check after every outdoor activity</div>
+              <figcaption>
+                Photo: U.S. CDC, public domain —
+                <a href="https://commons.wikimedia.org/wiki/File:Deer_tick_Ixodes_scapularis.jpg" target="_blank" rel="noopener">source</a>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats" aria-label="Tick facts overview">
+        <div class="container stats-grid">
+          <article>
+            <span class="stat-number">30%</span>
+            <p>of people report tick exposure during warmer months.</p>
+            <a class="source-link" href="https://www.cdc.gov/ticks/index.html" target="_blank" rel="noopener">Source: CDC</a>
+          </article>
+          <article>
+            <span class="stat-number">36–48 hrs</span>
+            <p>is the typical window for some ticks to transmit disease after attachment.</p>
+            <a class="source-link" href="https://www.cdc.gov/lyme/index.html" target="_blank" rel="noopener">Source: CDC</a>
+          </article>
+          <article>
+            <span class="stat-number">1 check</span>
+            <p>daily body and pet checks can help catch bites early.</p>
+            <a class="source-link" href="https://www.cdc.gov/ticks/prevention/index.html" target="_blank" rel="noopener">Source: CDC</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="section tab-panel">
+        <div class="container intro">
+          <div class="section-heading">
+            <p class="eyebrow">What are ticks?</p>
+            <h2>They thrive in warm, humid environments.</h2>
+          </div>
+          <div class="intro-grid">
+            <div>
+              <p>
+                Ticks are arachnids, not insects, and they feed on the blood of animals
+                and people. They are most active in spring, summer, and early fall,
+                especially in grassy, wooded, and brushy areas.
+              </p>
+              <p>
+                A tick bite may seem harmless at first, but some species carry bacteria,
+                viruses, or parasites that can lead to illness. Because symptoms may appear
+                days or weeks after a bite, prevention and routine checks matter.
+              </p>
+            </div>
+            <div class="info-panel">
+              <h3>Common places ticks hide</h3>
+              <ul>
+                <li>Along the scalp and hairline</li>
+                <li>Behind the ears</li>
+                <li>Under the arms</li>
+                <li>Inside the waistband</li>
+                <li>Between the legs</li>
+                <li>On pets and fur</li>
+              </ul>
+              <a class="source-link" href="https://www.cdc.gov/ticks/about/index.html" target="_blank" rel="noopener">Source: CDC — About Ticks</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="diseases" class="section section-alt tab-panel">
+        <div class="container">
+          <div class="section-heading centered">
+            <p class="eyebrow">Tick-borne diseases</p>
+            <h2>Know the risks.</h2>
+          </div>
+
+          <div class="card-grid">
+            <article class="disease-card">
+              <span class="card-icon">🩺</span>
+              <h3>Lyme disease</h3>
+              <p>
+                One of the most common tick-borne illnesses in many regions, often
+                associated with a bull’s-eye rash and flu-like symptoms.
+              </p>
+              <a class="source-link" href="https://www.cdc.gov/lyme/index.html" target="_blank" rel="noopener">Source: CDC — Lyme Disease</a>
+            </article>
+
+            <article class="disease-card">
+              <span class="card-icon">🌡️</span>
+              <h3>Rocky Mountain Spotted Fever</h3>
+              <p>
+                A serious infection that can cause fever, headache, rash, and severe
+                illness if not treated promptly.
+              </p>
+              <a class="source-link" href="https://www.cdc.gov/rocky-mountain-spotted-fever/about/index.html" target="_blank" rel="noopener">Source: CDC — RMSF</a>
+            </article>
+
+            <article class="disease-card">
+              <span class="card-icon">🦠</span>
+              <h3>Ehrlichiosis</h3>
+              <p>
+                This bacterial illness may cause fever, chills, muscle aches, and
+                fatigue, sometimes requiring medical care.
+              </p>
+              <a class="source-link" href="https://www.cdc.gov/ehrlichiosis/about/index.html" target="_blank" rel="noopener">Source: CDC — Ehrlichiosis</a>
+            </article>
+
+            <article class="disease-card">
+              <span class="card-icon">🔬</span>
+              <h3>Babesiosis</h3>
+              <p>
+                A parasite infection that can lead to fever, fatigue, and anemia,
+                especially in people with weakened immunity.
+              </p>
+              <a class="source-link" href="https://www.cdc.gov/babesiosis/about/index.html" target="_blank" rel="noopener">Source: CDC — Babesiosis</a>
+            </article>
+
+            <article class="disease-card">
+              <span class="card-icon">🌿</span>
+              <h3>Anaplasmosis</h3>
+              <p>
+                Can cause fever, body aches, and weakness, and is treated with
+                antibiotics when diagnosed early.
+              </p>
+              <a class="source-link" href="https://www.cdc.gov/anaplasmosis/about/index.html" target="_blank" rel="noopener">Source: CDC — Anaplasmosis</a>
+            </article>
+
+            <article class="disease-card">
+              <span class="card-icon">🧪</span>
+              <h3>Alpha-gal syndrome</h3>
+              <p>
+                A red-meat allergy triggered by tick bites in some regions, sometimes
+                causing delayed reactions after eating meat.
+              </p>
+              <a class="source-link" href="https://www.cdc.gov/alpha-gal-syndrome/index.html" target="_blank" rel="noopener">Source: CDC — Alpha-gal Syndrome</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="symptom-checker" class="section symptom-checker tab-panel">
+        <div class="container">
+          <div class="section-heading centered">
+            <p class="eyebrow">Symptom checker</p>
+            <h2>What might your symptoms mean?</h2>
+          </div>
+
+          <div class="quiz-disclaimer">
+            <strong>Not a diagnosis.</strong> This tool gives a rough, informational
+            match based on symptom overlap with tick-borne illnesses described by the
+            CDC. It cannot identify a specific tick species or confirm any condition.
+            Always see a healthcare provider for fever, rash, or other symptoms after
+            a tick bite.
+          </div>
+
+          <div class="quiz-panel">
+            <form id="symptom-form">
+              <ul class="symptom-grid">
+                <li class="symptom-option">
+                  <input type="checkbox" name="symptoms" value="bullseye_rash" />
+                  <span>Expanding "bull's-eye" rash at the bite site</span>
+                </li>
+                <li class="symptom-option">
+                  <input type="checkbox" name="symptoms" value="spotted_rash" />
+                  <span>Rash on wrists, ankles, palms, or soles</span>
+                </li>
+                <li class="symptom-option">
+                  <input type="checkbox" name="symptoms" value="fever" />
+                  <span>Fever</span>
+                </li>
+                <li class="symptom-option">
+                  <input type="checkbox" name="symptoms" value="chills" />
+                  <span>Chills</span>
+                </li>
+                <li class="symptom-option">
+                  <input type="checkbox" name="symptoms" value="headache" />
+                  <span>Headache</span>
+                </li>
+                <li class="symptom-option">
+                  <input type="checkbox" name="symptoms" value="muscle_aches" />
+                  <span>Muscle or body aches</span>
+                </li>
+                <li class="symptom-option">
+                  <input type="checkbox" name="symptoms" value="joint_pain" />
+                  <span>Joint pain or swelling</span>
+                </li>
+                <li class="symptom-option">
+                  <input type="checkbox" name="symptoms" value="fatigue" />
+                  <span>Unusual fatigue</span>
+                </li>
+                <li class="symptom-option">
+                  <input type="checkbox" name="symptoms" value="nausea" />
+                  <span>Nausea, vomiting, or loss of appetite</span>
+                </li>
+                <li class="symptom-option">
+                  <input type="checkbox" name="symptoms" value="anemia_signs" />
+                  <span>Dark urine, jaundice, or anemia-like fatigue</span>
+                </li>
+                <li class="symptom-option">
+                  <input type="checkbox" name="symptoms" value="facial_palsy" />
+                  <span>Facial drooping (Bell's palsy)</span>
+                </li>
+                <li class="symptom-option">
+                  <input type="checkbox" name="symptoms" value="meat_reaction" />
+                  <span>Allergic reaction hours after eating red meat</span>
+                </li>
+              </ul>
+
+              <div class="quiz-actions">
+                <button type="submit" class="button">Check my symptoms</button>
+                <label class="quiz-consent">
+                  <input type="checkbox" id="quiz-consent" name="consent" required />
+                  <span>
+                    I agree my anonymized answers (no name, email, or contact info) may
+                    be stored to help improve these statistics.
+                  </span>
+                </label>
+              </div>
+            </form>
+
+            <div class="quiz-result" id="quiz-result" hidden>
+              <div id="quiz-result-content"></div>
+              <p class="quiz-note">
+                Results are generated locally from a simple rule-based match against
+                CDC-described symptom patterns — not a medical diagnosis.
+                <a
+                  class="source-link"
+                  href="https://www.cdc.gov/ticks/index.html"
+                  target="_blank"
+                  rel="noopener"
+                  >Source: CDC — Ticks</a
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="prevention" class="section tab-panel">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Prevention</p>
+            <h2>Smart habits can lower your risk.</h2>
+          </div>
+
+          <div class="prevention-grid">
+            <div class="checklist-card">
+              <h3>Before you go outside</h3>
+              <ul>
+                <li>Wear long sleeves and long pants.</li>
+                <li>Tuck pants into socks or boots.</li>
+                <li>Use EPA-approved insect repellent on exposed skin.</li>
+                <li>Choose treated clothing or gear when hiking or camping.</li>
+              </ul>
+              <a class="source-link" href="https://www.epa.gov/insect-repellents/find-insect-repellent-right-you" target="_blank" rel="noopener">Source: EPA — Insect Repellents</a>
+            </div>
+
+            <div class="checklist-card">
+              <h3>After being outdoors</h3>
+              <ul>
+                <li>Check your body thoroughly, including scalp and groin.</li>
+                <li>Inspect pets, backpacks, and gear.</li>
+                <li>Shower soon after outdoor activity.</li>
+                <li>Dry clothes on high heat to kill attached ticks.</li>
+              </ul>
+              <a class="source-link" href="https://www.cdc.gov/ticks/prevention/index.html" target="_blank" rel="noopener">Source: CDC — Preventing Tick Bites</a>
+            </div>
+
+            <div class="checklist-card">
+              <h3>Protect your yard</h3>
+              <ul>
+                <li>Keep grass trimmed and shrubs tidy.</li>
+                <li>Create a barrier between wooded areas and play spaces.</li>
+                <li>Check wildlife and keep rodents away from the home.</li>
+                <li>Use tick-safe treatment options in high-risk zones.</li>
+              </ul>
+              <a class="source-link" href="https://www.cdc.gov/ticks/prevention/index.html" target="_blank" rel="noopener">Source: CDC — Preventing Tick Bites</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="after-bite" class="section section-highlight tab-panel">
+        <div class="container action-wrap">
+          <div>
+            <p class="eyebrow">If bitten</p>
+            <h2>Remove a tick correctly and monitor symptoms.</h2>
+          </div>
+          <div class="steps">
+            <div>
+              <span>1</span>
+              <p>Use fine-tipped tweezers to grasp the tick close to the skin.</p>
+            </div>
+            <div>
+              <span>2</span>
+              <p>Pull upward with steady pressure without twisting or crushing it.</p>
+            </div>
+            <div>
+              <span>3</span>
+              <p>Clean the area and monitor for fever, rash, or flu-like symptoms.</p>
+            </div>
+          </div>
+          <a class="source-link source-link-light" href="https://www.cdc.gov/ticks/index.html" target="_blank" rel="noopener">Source: CDC — Ticks</a>
+        </div>
+      </section>
+
+      <section class="section cta">
+        <div class="container cta-box">
+          <div>
+            <p class="eyebrow">Take action</p>
+            <h2>Tick awareness saves time, stress, and health.</h2>
+          </div>
+          <a class="button" href="#top">Back to top</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>TickTalk</p>
+        <p>Awareness, prevention, and protection for your family and pets.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
